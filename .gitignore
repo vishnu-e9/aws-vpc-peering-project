@@ -1,0 +1,17 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive keys and credentials (never commit)
+*.pem
+*.ppk
+*.key
+.env
+*access-key*
+*credentials*
+
+# Editor / temporary files
+.vscode/
+*.tmp
+*.log
